@@ -1,0 +1,26 @@
+{
+  "architecture": "CNN-LSTM-Transformer-GPU-Optimized",
+  "total_training_time": 4975.54092502594,
+  "epochs": 5,
+  "best_val_tss": 0.0,
+  "test_metrics": {
+    "POD": 0.0,
+    "FAR": 0.9999999995652173,
+    "TSS": -0.9999999995652173,
+    "Precision": 0.0,
+    "Accuracy": 0.0,
+    "TP": 0.0,
+    "TN": 0.0,
+    "FP": 23.0,
+    "FN": 0.0
+  },
+  "gpu_optimization": {
+    "mixed_precision": true,
+    "gradient_accumulation": 2,
+    "cudnn_benchmark": true,
+    "tf32_enabled": true,
+    "num_workers": 0
+  },
+  "export_date": "2025-11-17T06:42:20.142325",
+  "device": "cuda"
+}
